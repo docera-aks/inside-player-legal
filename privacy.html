@@ -1,3 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Inside Player</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --border: #e2e8f0;
+      --text: #0f172a;
+      --muted: #475569;
+      --accent: #1d4ed8;
+      --code-bg: #f1f5f9;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b0e14;
+        --surface: #121721;
+        --border: #232b3b;
+        --text: #eef2f7;
+        --muted: #94a3b8;
+        --accent: #60a5fa;
+        --code-bg: #1e2636;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      padding: 32px 16px 64px;
+    }
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+    }
+    .document {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 36px 32px;
+    }
+    header {
+      padding-bottom: 20px;
+      margin-bottom: 24px;
+      border-bottom: 1px solid var(--border);
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 26px;
+      font-weight: 700;
+      line-height: 1.25;
+      letter-spacing: -0.02em;
+    }
+    .meta {
+      margin: 0;
+      font-size: 13.5px;
+      color: var(--muted);
+    }
+    h2 {
+      margin: 26px 0 10px;
+      font-size: 17px;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+    }
+    p {
+      margin: 0 0 12px;
+      font-size: 15px;
+    }
+    ul {
+      margin: 0 0 14px;
+      padding-left: 20px;
+    }
+    li {
+      margin-bottom: 8px;
+      font-size: 15px;
+    }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.86em;
+      background: var(--code-bg);
+      padding: 2px 6px;
+      border-radius: 5px;
+    }
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    footer {
+      margin-top: 32px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--muted);
+    }
+    @media (max-width: 600px) {
+      .document {
+        padding: 24px 20px;
+      }
+      h1 {
+        font-size: 22px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <article class="document">
+      <header>
+        <h1>Privacy Policy</h1>
+        <p class="meta">
+          Application: Inside Player (<code>com.insideplayer.media</code>) &middot; Effective Date: December 26, 2026
+        </p>
+      </header>
+
+      <h2>1. Overview</h2>
+      <p>
+        This Privacy Policy explains how Inside Player handles user information and device permissions on Android. Inside Player operates locally on your device as an offline audio player, video player, media editor, and private vault. We do not collect, store, transmit, sell, or share personal data, media files, usage analytics, or diagnostic logs.
+      </p>
+
+      <h2>2. Data Collection and Storage</h2>
+      <p>
+        Inside Player does not require user registration or sign-in and does not connect to external developer servers. All application data remains exclusively on your device:
+      </p>
+      <ul>
+        <li>Audio files, video files, playlists, equalizer settings, playback preferences, bookmarks, and exported studio files remain stored locally on your device.</li>
+        <li>Private Vault lock credentials (stored as cryptographic hashes) and encrypted media files remain strictly inside app-private storage on your device.</li>
+      </ul>
+
+      <h2>3. Device Permissions</h2>
+      <p>
+        Inside Player requests only the Android permissions necessary to provide its core offline functionality:
+      </p>
+      <ul>
+        <li>
+          <strong>Media Storage Access</strong> (<code>READ_MEDIA_AUDIO</code>, <code>READ_MEDIA_VIDEO</code>, <code>READ_MEDIA_VISUAL_USER_SELECTED</code>, and on older Android versions <code>READ_EXTERNAL_STORAGE</code> / <code>WRITE_EXTERNAL_STORAGE</code>): Required to read, play, organize folders, and edit local audio and video files stored on your device.
+        </li>
+        <li>
+          <strong>Background Playback and Notifications</strong> (<code>FOREGROUND_SERVICE</code>, <code>FOREGROUND_SERVICE_MEDIA_PLAYBACK</code>, <code>POST_NOTIFICATIONS</code>, <code>WAKE_LOCK</code>): Required to maintain continuous offline audio playback in the background or while the screen is locked, with notification and lock-screen media controls.
+        </li>
+        <li>
+          <strong>Microphone</strong> (<code>RECORD_AUDIO</code>, optional): Requested only when you use the Voice Recorder tool in Studio. Recordings are saved directly to your device storage and are not transmitted externally.
         </li>
         <li>
           <strong>Modify System Settings</strong> (<code>WRITE_SETTINGS</code>, optional): Requested only when you choose to assign a trimmed audio clip as your device's default call ringtone.
